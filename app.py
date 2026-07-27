@@ -5,9 +5,9 @@ import sklearn
 import numpy as np
 from joblib import dump, load
 
-print("numpy", np.__version__)
-print("pandas", pd.__version__)
-print("sklearn", sklearn.__version__)
+# print("numpy", np.__version__)
+# print("pandas", pd.__version__)
+# print("sklearn", sklearn.__version__)
 
 app = Flask(__name__)
 
